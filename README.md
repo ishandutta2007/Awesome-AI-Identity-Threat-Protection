@@ -1,124 +1,245 @@
 # Awesome-AI-Identity-Threat-Protection
 
-# Top AI Identity Threat Protection Ecosystem
-
-**Curated List of SaaS Products & Open-Source GitHub Projects**  
-*Focused on AI-Powered Identity Threat Detection & Response (ITDR), Identity Security Posture Management (ISPM), Non-Human Identity (NHI) Defense & Graph Attack-Path Analysis*  
-**Last updated: January 2027**
-
-This repository tracks notable **SaaS platforms** and **open-source projects** for **AI Identity Threat Protection (ITDR & ISPM)**. These tools detect compromised human and non-human identities (NHIs/AI agents), block session-token hijacking and MFA fatigue attacks, map privilege-escalation paths across Active Directory, Entra ID, Okta, and cloud IAM, and automate identity containment and recovery.
-
-**Examples** include Okta AI-Powered Threat Protection, CrowdStrike Falcon Identity Protection, Silverfort, Semperis, Saviynt, SailPoint, Microsoft Entra ID Protection, PingOne Protect, Obsidian Security, and Authomize (the category leaders). 
-
-**Open-source emphasis**: This section is heavily expanded with every major active project for self-hosting, graph-based identity attack-path analysis, Active Directory & Entra ID threat detection, OAuth/token anomaly monitoring, and open-source IAM/PAM — ideal for IAM engineers, SOC analysts, blue teams, and security architects defending modern identity perimeters.
-
-Contributions welcome! Open a PR to add/update entries. Keep descriptions factual and link to official sites.
-
-## Table of Contents
-- [SaaS/Hosted Platforms](#saashosted-platforms)
-- [Open-Source GitHub Projects](#open-source-github-projects)
-- [How to Contribute](#how-to-contribute)
-- [Disclaimer](#disclaimer)
-
-## SaaS/Hosted Platforms
-
-- **[Okta AI-Powered Threat Protection](https://okta.com)**  
-  AI-driven identity security suite featuring Identity Threat Protection with Okta AI, continuous session risk evaluation, Universal Logout revocation, and adaptive MFA against credential and token theft.
-
-- **[CrowdStrike Falcon Identity Protection](https://crowdstrike.com)**  
-  Real-time Identity Threat Detection and Response (ITDR) platform combining behavioral AI analytics, live Kerberos/NTLM attack blocking, and unified endpoint-to-identity correlation.
-
-- **[Silverfort](https://silverfort.com)**  
-  Unified Identity Security Platform extending AI-driven risk analysis, MFA enforcement, and automated ITDR across on-premises Active Directory, cloud IdPs, service accounts, and legacy systems.
-
-- **[Semperis](https://semperis.com)**  
-  Identity-first cyber resilience and ITDR platform providing continuous Active Directory and Entra ID posture auditing, real-time indicator-of-exposure/compromise detection, and automated forest recovery.
-
-- **[Saviynt](https://saviynt.com)**  
-  AI-powered converged Identity Governance and Administration (IGA) platform offering intelligent access analytics, privilege risk scoring, and automated lifecycle governance across human and AI identities.
-
-- **[SailPoint (Identity Security Cloud)](https://sailpoint.com)**  
-  Enterprise AI-driven identity security platform automating role discovery, access certifications, non-human identity governance, and anomalous entitlement remediation.
-
-- **[Microsoft Entra ID Protection](https://microsoft.com)**  
-  Cloud-native AI/ML identity risk engine detecting leaked credentials, anomalous sign-ins, token theft, and AiTM phishing with automated Conditional Access remediation.
-
-- **[PingOne Protect](https://pingidentity.com)**  
-  AI-powered risk management and fraud detection service analyzing behavioral biometrics, device posture, and network signals in real time to block account takeover and bot attacks.
-
-- **[Obsidian Security](https://obsidiansecurity.com)**  
-  SaaS and AI agent identity security platform delivering continuous posture management, third-party OAuth app governance, and real-time account takeover detection across SaaS environments.
-
-- **[Authomize (Delinea)](https://delinea.com/)**  
-  Identity Threat Detection and Response (ITDR) and CIEM platform mapping effective access privileges across cloud, SaaS, and IAM infrastructure to prevent privilege escalation and lateral movement.
-
-## Open-Source GitHub Projects
-
-- **[BloodHound Community Edition](https://github.com)**  
-  Industry-standard graph-based identity attack-path analysis platform maintained by SpecterOps that maps hidden privilege-escalation routes across Active Directory, Entra ID, and OpenGraph sources.
-
-- **[ADTrapper](https://github.com)**  
-  Containerized open-source Active Directory security analytics platform ingesting Kerberos, logon, and ADCS events with 55+ TypeScript detection rules for password spraying, brute-force, and privilege abuse.
-
-- **[Authomize Open-ITDR](https://github.com/authomize/Open-ITDR)**  
-  Open-source ITDR framework offering Node-RED automated response workflows, identity connectors, and security testing utilities for mitigating account takeover and enforcing least privilege.
-
-- **[nicolonsky/ITDR](https://github.com/nicolonsky/ITDR)**  
-  Curated open-source repository of Microsoft Entra ID and Azure AD detection rules, KQL hunting queries, AAGUID watchlists, and automated service-principal containment playbooks.
-
-- **[Jagadish Azure AI SOC (ITDR Pack)](https://github.com/jagadishmazure-jpg/Jagadish-azure-ai-soc)**  
-  Open-source AI-assisted identity threat detection pack targeting stolen session tokens, illicit OAuth consent grants, device-code phishing, legacy protocol bypasses, and malicious inbox rules.
-
-- **[PingCastle](https://github.com)**  
-  Widely adopted Active Directory security posture and risk assessment engine that audits domain hygiene, trust relationships, and delegation misconfigurations with actionable health scores.
-
-- **[Locksmith](https://github.com)**  
-  Open-source PowerShell auditing and remediation tool specialized in identifying and fixing Active Directory Certificate Services (ADCS) ESC1–ESC14 privilege-escalation vulnerabilities.
-
-- **[Certify / Certipy](https://github.com)**  
-  Open-source offensive and defensive auditing suite for enumerating misconfigured ADCS certificate templates, Golden Certificates, and Kerberos PKINIT identity risks.
-
-- **[ActiveDirectory-SAST](https://github.com)**  
-  Collection of 94+ Sigma-format detection rules mapped to MITRE ATT&CK covering Kerberoasting, DCSync, Golden Ticket, and Active Directory persistence techniques.
-
-- **[Keycloak](https://github.com)**  
-  CNCF open-source Identity and Access Management (IAM) platform featuring adaptive risk-based authentication flows, OAuth2/OIDC token hardening, and brute-force detection.
-
-- **[Authentik](https://github.com)**  
-  Self-hosted, open-source identity provider supporting dynamic policy evaluation, device trust checks, anomaly-aware authentication stages, and granular RBAC.
-
-- **[Teleport](https://github.com)**  
-  Open-source infrastructure identity and zero-trust access platform replacing static credentials with short-lived cryptographic certificates, session recording, and behavioral access policies.
-
-- **[Cartography (CNCF)](https://github.com)**  
-  Open-source Neo4j-powered infrastructure and identity graph tool that maps relationships between AWS IAM, Okta, Entra ID, Kubernetes, and workloads to expose blast-radius paths.
-
-- **[Prowler](https://github.com)**  
-  Open-source multi-cloud security posture and CIEM scanner auditing IAM roles, over-permissive policies, MFA gaps, and credential hygiene across AWS, Azure, GCP, and M365.
-
-- **[OpenCTI](https://github.com)**  
-  Open-source cyber threat intelligence platform built on STIX 2.1 that correlates compromised credentials, malicious IP/ASN infrastructure, and identity attack TTPs for SOC enrichment.
-
-### Additional Strong Open-Source Options
-
-- **[SPIFFE / SPIRE](https://github.com)** for cryptographic workload and non-human identity (NHI) attestation eliminating long-lived API secrets.
-- **[MidPoint (Evolveum)](https://github.com)** for open-source Identity Governance and Administration (IGA), role mining, and automated access recertification.
-- **[domain_audit.py](https://github.com)** for automated Python-based Active Directory privilege and misconfiguration auditing.
-- **[Wazuh](https://github.com)** for open-source SIEM/XDR correlation of Windows Security, Linux PAM, and cloud IdP authentication anomalies.
-- **[SigmaHQ Rules (Windows/Cloud Identity)](https://github.com)** for vendor-agnostic detection rules covering Entra ID, Okta, AWS CloudTrail, and Active Directory identity attacks.
-
-**Frameworks for building custom systems**: Combine **BloodHound Community Edition** + **PingCastle** (identity posture & attack-path graphing) with **ADTrapper** + **SigmaHQ Rules** (real-time AD/IdP telemetry detection), **Keycloak** or **Teleport** (zero-trust authentication), and **Open-ITDR** (automated token/account revocation) for end-to-end open-source identity threat protection.
-
-## How to Contribute
-
-1. Fork the repo.
-2. Add/edit entries in `README.md` (follow existing format).
-3. Include: name, link, 1–2 sentence description, and whether it's SaaS or open-source.
-4. Submit PR with a short explanation.
-
-Star the repo if you find it useful!
-
-## Disclaimer
-
-- This is a **community-curated** list — not exhaustive and not an endorsement.
+## Top AI Identity Threat Protection Ecosystem
+
+
+
+**Curated List of SaaS Products & Open-Source GitHub Projects**  
+
+*Focused on AI-Powered Identity Threat Detection & Response (ITDR), Identity Security Posture Management (ISPM), Non-Human Identity (NHI) Defense & Graph Attack-Path Analysis*  
+
+**Last updated: January 2027**
+
+
+
+This repository tracks notable **SaaS platforms** and **open-source projects** for **AI Identity Threat Protection (ITDR & ISPM)**. These tools detect compromised human and non-human identities (NHIs/AI agents), block session-token hijacking and MFA fatigue attacks, map privilege-escalation paths across Active Directory, Entra ID, Okta, and cloud IAM, and automate identity containment and recovery.
+
+
+
+**Examples** include Okta AI-Powered Threat Protection, CrowdStrike Falcon Identity Protection, Silverfort, Semperis, Saviynt, SailPoint, Microsoft Entra ID Protection, PingOne Protect, Obsidian Security, and Authomize (the category leaders). 
+
+
+
+**Open-source emphasis**: This section is heavily expanded with every major active project for self-hosting, graph-based identity attack-path analysis, Active Directory & Entra ID threat detection, OAuth/token anomaly monitoring, and open-source IAM/PAM — ideal for IAM engineers, SOC analysts, blue teams, and security architects defending modern identity perimeters.
+
+
+
+Contributions welcome! Open a PR to add/update entries. Keep descriptions factual and link to official sites.
+
+
+
+## Table of Contents
+
+- [SaaS/Hosted Platforms](#saashosted-platforms)
+
+- [Open-Source GitHub Projects](#open-source-github-projects)
+
+- [How to Contribute](#how-to-contribute)
+
+- [Disclaimer](#disclaimer)
+
+
+
+## SaaS/Hosted Platforms
+
+
+
+- **[Okta AI-Powered Threat Protection](https://okta.com)**  
+
+  AI-driven identity security suite featuring Identity Threat Protection with Okta AI, continuous session risk evaluation, Universal Logout revocation, and adaptive MFA against credential and token theft.
+
+
+
+- **[CrowdStrike Falcon Identity Protection](https://crowdstrike.com)**  
+
+  Real-time Identity Threat Detection and Response (ITDR) platform combining behavioral AI analytics, live Kerberos/NTLM attack blocking, and unified endpoint-to-identity correlation.
+
+
+
+- **[Silverfort](https://silverfort.com)**  
+
+  Unified Identity Security Platform extending AI-driven risk analysis, MFA enforcement, and automated ITDR across on-premises Active Directory, cloud IdPs, service accounts, and legacy systems.
+
+
+
+- **[Semperis](https://semperis.com)**  
+
+  Identity-first cyber resilience and ITDR platform providing continuous Active Directory and Entra ID posture auditing, real-time indicator-of-exposure/compromise detection, and automated forest recovery.
+
+
+
+- **[Saviynt](https://saviynt.com)**  
+
+  AI-powered converged Identity Governance and Administration (IGA) platform offering intelligent access analytics, privilege risk scoring, and automated lifecycle governance across human and AI identities.
+
+
+
+- **[SailPoint (Identity Security Cloud)](https://sailpoint.com)**  
+
+  Enterprise AI-driven identity security platform automating role discovery, access certifications, non-human identity governance, and anomalous entitlement remediation.
+
+
+
+- **[Microsoft Entra ID Protection](https://microsoft.com)**  
+
+  Cloud-native AI/ML identity risk engine detecting leaked credentials, anomalous sign-ins, token theft, and AiTM phishing with automated Conditional Access remediation.
+
+
+
+- **[PingOne Protect](https://pingidentity.com)**  
+
+  AI-powered risk management and fraud detection service analyzing behavioral biometrics, device posture, and network signals in real time to block account takeover and bot attacks.
+
+
+
+- **[Obsidian Security](https://obsidiansecurity.com)**  
+
+  SaaS and AI agent identity security platform delivering continuous posture management, third-party OAuth app governance, and real-time account takeover detection across SaaS environments.
+
+
+
+- **[Authomize (Delinea)](https://delinea.com/)**  
+
+  Identity Threat Detection and Response (ITDR) and CIEM platform mapping effective access privileges across cloud, SaaS, and IAM infrastructure to prevent privilege escalation and lateral movement.
+
+
+
+## Open-Source GitHub Projects
+
+
+
+- **[BloodHound Community Edition](https://github.com)**  
+
+  Industry-standard graph-based identity attack-path analysis platform maintained by SpecterOps that maps hidden privilege-escalation routes across Active Directory, Entra ID, and OpenGraph sources.
+
+
+
+- **[ADTrapper](https://github.com)**  
+
+  Containerized open-source Active Directory security analytics platform ingesting Kerberos, logon, and ADCS events with 55+ TypeScript detection rules for password spraying, brute-force, and privilege abuse.
+
+
+
+- **[Authomize Open-ITDR](https://github.com/authomize/Open-ITDR)**  
+
+  Open-source ITDR framework offering Node-RED automated response workflows, identity connectors, and security testing utilities for mitigating account takeover and enforcing least privilege.
+
+
+
+- **[nicolonsky/ITDR](https://github.com/nicolonsky/ITDR)**  
+
+  Curated open-source repository of Microsoft Entra ID and Azure AD detection rules, KQL hunting queries, AAGUID watchlists, and automated service-principal containment playbooks.
+
+
+
+- **[Jagadish Azure AI SOC (ITDR Pack)](https://github.com/jagadishmazure-jpg/Jagadish-azure-ai-soc)**  
+
+  Open-source AI-assisted identity threat detection pack targeting stolen session tokens, illicit OAuth consent grants, device-code phishing, legacy protocol bypasses, and malicious inbox rules.
+
+
+
+- **[PingCastle](https://github.com)**  
+
+  Widely adopted Active Directory security posture and risk assessment engine that audits domain hygiene, trust relationships, and delegation misconfigurations with actionable health scores.
+
+
+
+- **[Locksmith](https://github.com)**  
+
+  Open-source PowerShell auditing and remediation tool specialized in identifying and fixing Active Directory Certificate Services (ADCS) ESC1–ESC14 privilege-escalation vulnerabilities.
+
+
+
+- **[Certify / Certipy](https://github.com)**  
+
+  Open-source offensive and defensive auditing suite for enumerating misconfigured ADCS certificate templates, Golden Certificates, and Kerberos PKINIT identity risks.
+
+
+
+- **[ActiveDirectory-SAST](https://github.com)**  
+
+  Collection of 94+ Sigma-format detection rules mapped to MITRE ATT&CK covering Kerberoasting, DCSync, Golden Ticket, and Active Directory persistence techniques.
+
+
+
+- **[Keycloak](https://github.com)**  
+
+  CNCF open-source Identity and Access Management (IAM) platform featuring adaptive risk-based authentication flows, OAuth2/OIDC token hardening, and brute-force detection.
+
+
+
+- **[Authentik](https://github.com)**  
+
+  Self-hosted, open-source identity provider supporting dynamic policy evaluation, device trust checks, anomaly-aware authentication stages, and granular RBAC.
+
+
+
+- **[Teleport](https://github.com)**  
+
+  Open-source infrastructure identity and zero-trust access platform replacing static credentials with short-lived cryptographic certificates, session recording, and behavioral access policies.
+
+
+
+- **[Cartography (CNCF)](https://github.com)**  
+
+  Open-source Neo4j-powered infrastructure and identity graph tool that maps relationships between AWS IAM, Okta, Entra ID, Kubernetes, and workloads to expose blast-radius paths.
+
+
+
+- **[Prowler](https://github.com)**  
+
+  Open-source multi-cloud security posture and CIEM scanner auditing IAM roles, over-permissive policies, MFA gaps, and credential hygiene across AWS, Azure, GCP, and M365.
+
+
+
+- **[OpenCTI](https://github.com)**  
+
+  Open-source cyber threat intelligence platform built on STIX 2.1 that correlates compromised credentials, malicious IP/ASN infrastructure, and identity attack TTPs for SOC enrichment.
+
+
+
+### Additional Strong Open-Source Options
+
+
+
+- **[SPIFFE / SPIRE](https://github.com)** for cryptographic workload and non-human identity (NHI) attestation eliminating long-lived API secrets.
+
+- **[MidPoint (Evolveum)](https://github.com)** for open-source Identity Governance and Administration (IGA), role mining, and automated access recertification.
+
+- **[domain_audit.py](https://github.com)** for automated Python-based Active Directory privilege and misconfiguration auditing.
+
+- **[Wazuh](https://github.com)** for open-source SIEM/XDR correlation of Windows Security, Linux PAM, and cloud IdP authentication anomalies.
+
+- **[SigmaHQ Rules (Windows/Cloud Identity)](https://github.com)** for vendor-agnostic detection rules covering Entra ID, Okta, AWS CloudTrail, and Active Directory identity attacks.
+
+
+
+**Frameworks for building custom systems**: Combine **BloodHound Community Edition** + **PingCastle** (identity posture & attack-path graphing) with **ADTrapper** + **SigmaHQ Rules** (real-time AD/IdP telemetry detection), **Keycloak** or **Teleport** (zero-trust authentication), and **Open-ITDR** (automated token/account revocation) for end-to-end open-source identity threat protection.
+
+
+
+## How to Contribute
+
+
+
+1. Fork the repo.
+
+2. Add/edit entries in `README.md` (follow existing format).
+
+3. Include: name, link, 1–2 sentence description, and whether it's SaaS or open-source.
+
+4. Submit PR with a short explanation.
+
+
+
+Star the repo if you find it useful!
+
+
+
+## Disclaimer
+
+
+
+- This is a **community-curated** list — not exhaustive and not an endorsement.
+
 - Identity threat protection requires defense-in-depth: pair behavioral detection and graph auditing with phishing-resistant MFA (FIDO2/WebAuthn), short-lived tokens, and strict Tier-0/privileged access isolation.
