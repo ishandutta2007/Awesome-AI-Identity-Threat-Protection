@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="100%" height="100%">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070B19"/>
+      <stop offset="50%" stop-color="#0F172A"/>
+      <stop offset="100%" stop-color="#1E1B4B"/>
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="50%" stop-color="#818CF8"/>
+      <stop offset="100%" stop-color="#C084FC"/>
+    </linearGradient>
+    <radialGradient id="orb1" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="orb2" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#A855F7" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#A855F7" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#334155" stroke-width="0.6" stroke-opacity="0.35"/>
+    </pattern>
+  </defs>
+
+  <!-- Background Layer -->
+  <rect width="1200" height="320" rx="16" fill="url(#bgGrad)"/>
+  <rect width="1200" height="320" rx="16" fill="url(#grid)"/>
+
+  <!-- Animated Ambient Orbs -->
+  <circle cx="220" cy="110" r="180" fill="url(#orb1)">
+    <animate attributeName="cx" values="220;270;220" dur="10s" repeatCount="indefinite"/>
+    <animate attributeName="cy" values="110;140;110" dur="8s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="960" cy="210" r="200" fill="url(#orb2)">
+    <animate attributeName="cx" values="960;910;960" dur="11s" repeatCount="indefinite"/>
+    <animate attributeName="cy" values="210;175;210" dur="9s" repeatCount="indefinite"/>
+  </circle>
+
+  <!-- Animated Identity Graph Nodes & Flows (Right Side Background) -->
+  <g stroke="#38BDF8" stroke-opacity="0.25" stroke-width="1.5" fill="none">
+    <line x1="870" y1="80" x2="980" y2="140"/>
+    <line x1="980" y1="140" x2="1090" y2="95"/>
+    <line x1="980" y1="140" x2="930" y2="235"/>
+    <line x1="930" y1="235" x2="1080" y2="225"/>
+  </g>
+  <g>
+    <circle cx="870" cy="80" r="6" fill="#38BDF8" opacity="0.7">
+      <animate attributeName="opacity" values="0.4;0.95;0.4" dur="3.5s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="980" cy="140" r="9" fill="#818CF8" opacity="0.85">
+      <animate attributeName="r" values="8;11;8" dur="4s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="1090" cy="95" r="6" fill="#C084FC" opacity="0.7">
+      <animate attributeName="opacity" values="0.9;0.35;0.9" dur="3.2s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="930" cy="235" r="5" fill="#38BDF8" opacity="0.65">
+      <animate attributeName="opacity" values="0.35;0.85;0.35" dur="4.2s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="1080" cy="225" r="7" fill="#818CF8" opacity="0.75">
+      <animate attributeName="opacity" values="0.85;0.4;0.85" dur="3.8s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+
+  <!-- Floating Feature Pills (Foreground Bottom) -->
+  <g font-family="Inter, Segoe UI, system-ui, sans-serif" font-size="13" font-weight="600">
+    <g transform="translate(72, 232)">
+      <rect width="110" height="32" rx="16" fill="#1E293B" stroke="#38BDF8" stroke-opacity="0.5"/>
+      <text x="55" y="21" text-anchor="middle" fill="#E0F2FE">ITDR &amp; ISPM</text>
+      <animateTransform attributeName="transform" type="translate" values="72,232;72,227;72,232" dur="4.5s" repeatCount="indefinite"/>
+    </g>
+    <g transform="translate(198, 232)">
+      <rect width="142" height="32" rx="16" fill="#1E293B" stroke="#818CF8" stroke-opacity="0.5"/>
+      <text x="71" y="21" text-anchor="middle" fill="#E0E7FF">NHI &amp; AI Agents</text>
+      <animateTransform attributeName="transform" type="translate" values="198,232;198,237;198,232" dur="5s" repeatCount="indefinite"/>
+    </g>
+    <g transform="translate(356, 232)">
+      <rect width="160" height="32" rx="16" fill="#1E293B" stroke="#C084FC" stroke-opacity="0.5"/>
+      <text x="80" y="21" text-anchor="middle" fill="#F3E8FF">Attack-Path Graphs</text>
+      <animateTransform attributeName="transform" type="translate" values="356,232;356,227;356,232" dur="4.8s" repeatCount="indefinite"/>
+    </g>
+  </g>
+
+  <!-- Foreground Title & Subtitle (Highest Paint Order) -->
+  <g font-family="Inter, Segoe UI, system-ui, -apple-system, sans-serif">
+    <text x="72" y="112" font-size="40" font-weight="800" fill="#F8FAFC" letter-spacing="-0.5">
+      Awesome AI Identity Threat Protection
+    </text>
+    <rect x="72" y="130" width="160" height="4" rx="2" fill="url(#accentGrad)"/>
+    <text x="72" y="168" font-size="18" font-weight="500" fill="#CBD5E1">
+      Curated SaaS Platforms &amp; Open-Source Tools for ITDR, ISPM &amp; NHI Defense
+    </text>
+    <text x="72" y="196" font-size="14" font-weight="400" fill="#94A3B8">
+      Detect compromised identities, block token hijacking, and map Active Directory &amp; Cloud IAM attack paths
+    </text>
+  </g>
+</svg>

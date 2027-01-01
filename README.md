@@ -1,3 +1,5 @@
+![Awesome AI Identity Threat Protection Banner](assets/banner.svg)
+
 # Awesome AI Identity Threat Protection (ITDR & ISPM)
 
 ## Curated Ecosystem of AI-Powered Identity Security, SaaS Platforms & Open-Source Tools
