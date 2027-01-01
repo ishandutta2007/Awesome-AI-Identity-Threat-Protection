@@ -156,3 +156,9 @@ Star the repo if you find it useful!
 ## 📈 Star History
 
 [![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-AI-Identity-Threat-Protection&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-AI-Identity-Threat-Protection&type=date&legend=top-left)
+
+## 💖 Support
+
+Thank you for exploring **Awesome AI Identity Threat Protection**! If you found this curated list helpful, please consider giving it a **star**, **forking** it, and **sharing** it with your security and IAM community.
+
+☕ [Buy me a coffee / Sponsor on GitHub](https://github.com/sponsors/ishandutta2007)
