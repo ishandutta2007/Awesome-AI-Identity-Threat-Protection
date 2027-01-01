@@ -1,18 +1,13 @@
-# Awesome-AI-Identity-Threat-Protection
+# Awesome AI Identity Threat Protection (ITDR & ISPM)
 
-## Top AI Identity Threat Protection Ecosystem
-
-
+## Curated Ecosystem of AI-Powered Identity Security, SaaS Platforms & Open-Source Tools
 
 **Curated List of SaaS Products & Open-Source GitHub Projects**  
-
 *Focused on AI-Powered Identity Threat Detection & Response (ITDR), Identity Security Posture Management (ISPM), Non-Human Identity (NHI) Defense & Graph Attack-Path Analysis*  
 
 **Last updated: January 2027**
 
-
-
-This repository tracks notable **SaaS platforms** and **open-source projects** for **AI Identity Threat Protection (ITDR & ISPM)**. These tools detect compromised human and non-human identities (NHIs/AI agents), block session-token hijacking and MFA fatigue attacks, map privilege-escalation paths across Active Directory, Entra ID, Okta, and cloud IAM, and automate identity containment and recovery.
+This repository tracks the top **SaaS platforms** and **open-source projects** for **AI Identity Threat Protection (ITDR & ISPM)**. These tools detect compromised human and non-human identities (NHIs / autonomous AI agents), block session-token hijacking, AiTM phishing, and MFA fatigue attacks, map privilege-escalation paths across Active Directory, Microsoft Entra ID, Okta, and cloud IAM, and automate identity containment and recovery.
 
 
 
