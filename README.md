@@ -40,6 +40,10 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 
 
+## Sector Overview & Market Dynamics
+
+The global Identity Threat Detection and Response (ITDR) and AI-driven identity security market is estimated at **$14B–$18B in 2026–2027** (growing at ~20%+ CAGR), driven by AI-enabled phishing, token theft, and the explosion of non-human identities (NHIs) and autonomous AI agents. The market is **moderately fragmented**, with hyperscale platform incumbents (Microsoft, CrowdStrike, Okta) consolidating core enterprise spend while specialized pure-play vendors (Silverfort, Semperis, Obsidian Security) capture high-growth niches across hybrid Active Directory, SaaS OAuth governance, and NHI defense.
+
 ## SaaS/Hosted Platforms
 
 | Platform | Description | Pricing | Free Tier Limit | Company Size (Revenue / Valuation) |
