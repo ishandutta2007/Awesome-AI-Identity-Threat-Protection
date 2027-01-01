@@ -66,61 +66,61 @@ The global Identity Threat Detection and Response (ITDR) and AI-driven identity 
 
 ## 🛠️ Open-Source GitHub Projects
 
-- **[Keycloak](https://github.com/keycloak/keycloak)** [![GitHub stars](https://img.shields.io/github/stars/keycloak/keycloak?style=social&color=white)](https://github.com/keycloak/keycloak/stargazers)  
+- **[Keycloak](https://github.com/keycloak/keycloak)** [![GitHub_Stars](https://img.shields.io/github/stars/keycloak/keycloak?style=social&color=white)](https://github.com/keycloak/keycloak/stargazers)  
   CNCF open-source Identity and Access Management (IAM) platform featuring adaptive risk-based authentication flows, OAuth2/OIDC token hardening, and brute-force detection.
 
-- **[Teleport](https://github.com/gravitational/teleport)** [![GitHub stars](https://img.shields.io/github/stars/gravitational/teleport?style=social&color=white)](https://github.com/gravitational/teleport/stargazers)  
+- **[Teleport](https://github.com/gravitational/teleport)** [![GitHub_Stars](https://img.shields.io/github/stars/gravitational/teleport?style=social&color=white)](https://github.com/gravitational/teleport/stargazers)  
   Open-source infrastructure identity and zero-trust access platform replacing static credentials with short-lived cryptographic certificates, session recording, and behavioral access policies.
 
-- **[Authentik](https://github.com/goauthentik/authentik)** [![GitHub stars](https://img.shields.io/github/stars/goauthentik/authentik?style=social&color=white)](https://github.com/goauthentik/authentik/stargazers)  
+- **[Authentik](https://github.com/goauthentik/authentik)** [![GitHub_Stars](https://img.shields.io/github/stars/goauthentik/authentik?style=social&color=white)](https://github.com/goauthentik/authentik/stargazers)  
   Self-hosted, open-source identity provider supporting dynamic policy evaluation, device trust checks, anomaly-aware authentication stages, and granular RBAC.
 
-- **[Wazuh](https://github.com/wazuh/wazuh)** [![GitHub stars](https://img.shields.io/github/stars/wazuh/wazuh?style=social&color=white)](https://github.com/wazuh/wazuh/stargazers)  
+- **[Wazuh](https://github.com/wazuh/wazuh)** [![GitHub_Stars](https://img.shields.io/github/stars/wazuh/wazuh?style=social&color=white)](https://github.com/wazuh/wazuh/stargazers)  
   Open-source SIEM/XDR platform for correlating Windows Security, Linux PAM, and cloud IdP authentication anomalies in real time.
 
-- **[Prowler](https://github.com/prowler-cloud/prowler)** [![GitHub stars](https://img.shields.io/github/stars/prowler-cloud/prowler?style=social&color=white)](https://github.com/prowler-cloud/prowler/stargazers)  
+- **[Prowler](https://github.com/prowler-cloud/prowler)** [![GitHub_Stars](https://img.shields.io/github/stars/prowler-cloud/prowler?style=social&color=white)](https://github.com/prowler-cloud/prowler/stargazers)  
   Open-source multi-cloud security posture and CIEM scanner auditing IAM roles, over-permissive policies, MFA gaps, and credential hygiene across AWS, Azure, GCP, and M365.
 
-- **[SigmaHQ Rules](https://github.com/SigmaHQ/sigma)** [![GitHub stars](https://img.shields.io/github/stars/SigmaHQ/sigma?style=social&color=white)](https://github.com/SigmaHQ/sigma/stargazers)  
+- **[SigmaHQ Rules](https://github.com/SigmaHQ/sigma)** [![GitHub_Stars](https://img.shields.io/github/stars/SigmaHQ/sigma?style=social&color=white)](https://github.com/SigmaHQ/sigma/stargazers)  
   Vendor-agnostic detection rules covering Entra ID, Okta, AWS CloudTrail, and Active Directory identity attacks.
 
-- **[OpenCTI](https://github.com/OpenCTI-Platform/opencti)** [![GitHub stars](https://img.shields.io/github/stars/OpenCTI-Platform/opencti?style=social&color=white)](https://github.com/OpenCTI-Platform/opencti/stargazers)  
+- **[OpenCTI](https://github.com/OpenCTI-Platform/opencti)** [![GitHub_Stars](https://img.shields.io/github/stars/OpenCTI-Platform/opencti?style=social&color=white)](https://github.com/OpenCTI-Platform/opencti/stargazers)  
   Open-source cyber threat intelligence platform built on STIX 2.1 that correlates compromised credentials, malicious IP/ASN infrastructure, and identity attack TTPs for SOC enrichment.
 
-- **[Ory Kratos](https://github.com/ory/kratos)** [![GitHub stars](https://img.shields.io/github/stars/ory/kratos?style=social&color=white)](https://github.com/ory/kratos/stargazers)  
+- **[Ory Kratos](https://github.com/ory/kratos)** [![GitHub_Stars](https://img.shields.io/github/stars/ory/kratos?style=social&color=white)](https://github.com/ory/kratos/stargazers)  
   Cloud-native open-source identity and user management system supporting WebAuthn/FIDO2 passwordless authentication, MFA, and zero-trust session management.
 
-- **[Cartography (CNCF)](https://github.com/cartography-cncf/cartography)** [![GitHub stars](https://img.shields.io/github/stars/cartography-cncf/cartography?style=social&color=white)](https://github.com/cartography-cncf/cartography/stargazers)  
+- **[Cartography (CNCF)](https://github.com/cartography-cncf/cartography)** [![GitHub_Stars](https://img.shields.io/github/stars/cartography-cncf/cartography?style=social&color=white)](https://github.com/cartography-cncf/cartography/stargazers)  
   Open-source Neo4j-powered infrastructure and identity graph tool that maps relationships between AWS IAM, Okta, Entra ID, Kubernetes, and workloads to expose blast-radius paths.
 
-- **[BloodHound Community Edition](https://github.com/SpecterOps/BloodHound)** [![GitHub stars](https://img.shields.io/github/stars/SpecterOps/BloodHound?style=social&color=white)](https://github.com/SpecterOps/BloodHound/stargazers)  
+- **[BloodHound Community Edition](https://github.com/SpecterOps/BloodHound)** [![GitHub_Stars](https://img.shields.io/github/stars/SpecterOps/BloodHound?style=social&color=white)](https://github.com/SpecterOps/BloodHound/stargazers)  
   Industry-standard graph-based identity attack-path analysis platform maintained by SpecterOps that maps hidden privilege-escalation routes across Active Directory, Entra ID, and OpenGraph sources.
 
-- **[OpenFGA](https://github.com/openfga/openfga)** [![GitHub stars](https://img.shields.io/github/stars/openfga/openfga?style=social&color=white)](https://github.com/openfga/openfga/stargazers)  
+- **[OpenFGA](https://github.com/openfga/openfga)** [![GitHub_Stars](https://img.shields.io/github/stars/openfga/openfga?style=social&color=white)](https://github.com/openfga/openfga/stargazers)  
   CNCF fine-grained authorization engine inspired by Google Zanzibar for modeling and enforcing least-privilege relationships across human and non-human identities.
 
-- **[Certipy](https://github.com/ly4k/Certipy)** [![GitHub stars](https://img.shields.io/github/stars/ly4k/Certipy?style=social&color=white)](https://github.com/ly4k/Certipy/stargazers)  
+- **[Certipy](https://github.com/ly4k/Certipy)** [![GitHub_Stars](https://img.shields.io/github/stars/ly4k/Certipy?style=social&color=white)](https://github.com/ly4k/Certipy/stargazers)  
   Open-source offensive and defensive auditing suite for enumerating misconfigured ADCS certificate templates, Golden Certificates, and Kerberos PKINIT identity risks.
 
-- **[SPIFFE / SPIRE](https://github.com/spiffe/spire)** [![GitHub stars](https://img.shields.io/github/stars/spiffe/spire?style=social&color=white)](https://github.com/spiffe/spire/stargazers)  
+- **[SPIFFE / SPIRE](https://github.com/spiffe/spire)** [![GitHub_Stars](https://img.shields.io/github/stars/spiffe/spire?style=social&color=white)](https://github.com/spiffe/spire/stargazers)  
   CNCF cryptographic workload and non-human identity (NHI) attestation platform eliminating long-lived API secrets.
 
-- **[PingCastle](https://github.com/vletoux/pingcastle)** [![GitHub stars](https://img.shields.io/github/stars/vletoux/pingcastle?style=social&color=white)](https://github.com/vletoux/pingcastle/stargazers)  
+- **[PingCastle](https://github.com/vletoux/pingcastle)** [![GitHub_Stars](https://img.shields.io/github/stars/vletoux/pingcastle?style=social&color=white)](https://github.com/vletoux/pingcastle/stargazers)  
   Widely adopted Active Directory security posture and risk assessment engine that audits domain hygiene, trust relationships, and delegation misconfigurations with actionable health scores.
 
-- **[MidPoint (Evolveum)](https://github.com/Evolveum/midpoint)** [![GitHub stars](https://img.shields.io/github/stars/Evolveum/midpoint?style=social&color=white)](https://github.com/Evolveum/midpoint/stargazers)  
+- **[MidPoint (Evolveum)](https://github.com/Evolveum/midpoint)** [![GitHub_Stars](https://img.shields.io/github/stars/Evolveum/midpoint?style=social&color=white)](https://github.com/Evolveum/midpoint/stargazers)  
   Open-source Identity Governance and Administration (IGA) platform for role mining, policy enforcement, and automated access recertification.
 
-- **[Locksmith](https://github.com/JakeHildreth/Locksmith)** [![GitHub stars](https://img.shields.io/github/stars/JakeHildreth/Locksmith?style=social&color=white)](https://github.com/JakeHildreth/Locksmith/stargazers)  
+- **[Locksmith](https://github.com/JakeHildreth/Locksmith)** [![GitHub_Stars](https://img.shields.io/github/stars/JakeHildreth/Locksmith?style=social&color=white)](https://github.com/JakeHildreth/Locksmith/stargazers)  
   Open-source PowerShell auditing and remediation tool specialized in identifying and fixing Active Directory Certificate Services (ADCS) ESC1–ESC14 privilege-escalation vulnerabilities.
 
-- **[nicolonsky/ITDR](https://github.com/nicolonsky/ITDR)** [![GitHub stars](https://img.shields.io/github/stars/nicolonsky/ITDR?style=social&color=white)](https://github.com/nicolonsky/ITDR/stargazers)  
+- **[nicolonsky/ITDR](https://github.com/nicolonsky/ITDR)** [![GitHub_Stars](https://img.shields.io/github/stars/nicolonsky/ITDR?style=social&color=white)](https://github.com/nicolonsky/ITDR/stargazers)  
   Curated open-source repository of Microsoft Entra ID and Azure AD detection rules, KQL hunting queries, AAGUID watchlists, and automated service-principal containment playbooks.
 
-- **[Authomize Open-ITDR](https://github.com/authomize/Open-ITDR)** [![GitHub stars](https://img.shields.io/github/stars/authomize/Open-ITDR?style=social&color=white)](https://github.com/authomize/Open-ITDR/stargazers)  
+- **[Authomize Open-ITDR](https://github.com/authomize/Open-ITDR)** [![GitHub_Stars](https://img.shields.io/github/stars/authomize/Open-ITDR?style=social&color=white)](https://github.com/authomize/Open-ITDR/stargazers)  
   Open-source ITDR framework offering Node-RED automated response workflows, identity connectors, and security testing utilities for mitigating account takeover and enforcing least privilege.
 
-- **[Jagadish Azure AI SOC (ITDR Pack)](https://github.com/jagadishmazure-jpg/Jagadish-azure-ai-soc)** [![GitHub stars](https://img.shields.io/github/stars/jagadishmazure-jpg/Jagadish-azure-ai-soc?style=social&color=white)](https://github.com/jagadishmazure-jpg/Jagadish-azure-ai-soc/stargazers)  
+- **[Jagadish Azure AI SOC (ITDR Pack)](https://github.com/jagadishmazure-jpg/Jagadish-azure-ai-soc)** [![GitHub_Stars](https://img.shields.io/github/stars/jagadishmazure-jpg/Jagadish-azure-ai-soc?style=social&color=white)](https://github.com/jagadishmazure-jpg/Jagadish-azure-ai-soc/stargazers)  
   Open-source AI-assisted identity threat detection pack targeting stolen session tokens, illicit OAuth consent grants, device-code phishing, legacy protocol bypasses, and malicious inbox rules.
 
 **Frameworks for building custom systems**: Combine **BloodHound Community Edition** + **PingCastle** (identity posture & attack-path graphing) with **Wazuh** + **SigmaHQ Rules** (real-time AD/IdP telemetry detection), **Keycloak** or **Teleport** (zero-trust authentication), and **Open-ITDR** (automated token/account revocation) for end-to-end open-source identity threat protection.
@@ -162,3 +162,12 @@ Star the repo if you find it useful!
 Thank you for exploring **Awesome AI Identity Threat Protection**! If you found this curated list helpful, please consider giving it a **star**, **forking** it, and **sharing** it with your security and IAM community.
 
 ☕ [Buy me a coffee / Sponsor on GitHub](https://github.com/sponsors/ishandutta2007)
+
+## ⭐ Star History
+
+<a href="https://star-history.com/#ishandutta2007/Awesome-AI-Identity-Threat-Protection&Timeline" align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/ishandutta2007_Awesome-AI-Identity-Threat-Protection_growth.svg">
+    <img alt="Star History Chart" src="assets/ishandutta2007_Awesome-AI-Identity-Threat-Protection_growth.svg">
+  </picture>
+</a>
