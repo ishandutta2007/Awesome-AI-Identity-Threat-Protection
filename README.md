@@ -152,3 +152,7 @@ Star the repo if you find it useful!
 - This is a **community-curated** list — not exhaustive and not an endorsement.
 
 - Identity threat protection requires defense-in-depth: pair behavioral detection and graph auditing with phishing-resistant MFA (FIDO2/WebAuthn), short-lived tokens, and strict Tier-0/privileged access isolation.
+
+## 📈 Star History
+
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-AI-Identity-Threat-Protection&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-AI-Identity-Threat-Protection&type=date&legend=top-left)
